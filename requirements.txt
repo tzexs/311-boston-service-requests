@@ -1,5 +1,4 @@
-azure-storage-blob
-azure-storage-file-datalake
-azure-identity
-dotenv
-urllib.request
+azure-identity>=1.16
+azure-storage-blob>=12.19
+python-dotenv>=1.0
+requests>=2.31
